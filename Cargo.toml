@@ -2,6 +2,10 @@
 name = "mathtosvg"
 version = "0.1.0"
 edition = "2024"
+description = "Render Wolfram-style calculus and physics expressions as SVG"
+readme = "README.md"
+documentation = "https://docs.rs/mathtosvg"
+exclude = ["test_out.rs"]
 
 [dependencies]
 anyhow = "1.0.104"
